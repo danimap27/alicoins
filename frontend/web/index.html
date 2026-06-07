@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alicoins — Max AliExpress Coins + Cheapest Variant</title>
+  <meta name="description" content="Paste any AliExpress product URL, get the maximum AliExpress Coins discount and the cheapest seller. All links are affiliate." />
+
+  <!-- Tailwind via CDN (MVP) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="styles.css" />
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+
+  <style>
+    :root {
+      --ae-orange: #ff4747;
+      --ae-yellow: #ffb800;
+    }
+  </style>
+</head>
+
+<body class="bg-slate-50 text-slate-900 min-h-screen">
+  <!-- Header -->
+  <header class="bg-white border-b border-slate-200">
+    <div class="max-w-4xl mx-auto px-4 py-4 flex items-center justify-between">
+      <div class="flex items-center gap-2">
+        <span class="text-2xl">🪙</span>
+        <h1 class="text-xl font-bold">Alicoins</h1>
+      </div>
+      <span class="text-xs text-slate-500">v0.1.0 MVP</span>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main class="max-w-4xl mx-auto px-4 py-8">
+    <section class="text-center mb-8">
+      <h2 class="text-3xl md:text-4xl font-bold mb-2">
+        Max <span class="text-yellow-500">coins</span>. Min price.
+      </h2>
+      <p class="text-slate-600">
+        Paste an AliExpress product URL. We'll get you the maximum Coins
+        discount and the cheapest seller — always with our affiliate link
+        baked in.
+      </p>
+    </section>
+
+    <!-- Form -->
+    <section class="bg-white rounded-xl shadow-sm p-6 mb-8">
+      <form id="check-form" class="flex flex-col md:flex-row gap-3">
+        <input
+          id="url-input"
+          name="url"
+          type="url"
+          required
+          placeholder="https://www.aliexpress.com/item/1005003091506814.html"
+          class="flex-1 px-4 py-3 border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-400"
+        />
+        <button
+          id="submit-btn"
+          type="submit"
+          class="px-6 py-3 bg-yellow-400 hover:bg-yellow-500 text-slate-900 font-semibold rounded-lg transition disabled:opacity-50 disabled:cursor-not-allowed"
+        >
+          Check it 🔎
+        </button>
+      </form>
+      <p id="error" class="text-red-500 text-sm mt-3 hidden"></p>
+    </section>
+
+    <!-- Result -->
+    <section id="result" class="hidden"></section>
+
+    <!-- Disclosure -->
+    <footer class="mt-12 text-center text-xs text-slate-500">
+      <p>
+        Affiliate links: we may earn a commission on purchases made through
+        these links. No cost to you.
+      </p>
+      <p class="mt-1">
+        Alicoins is not affiliated with AliExpress. All trademarks belong to
+        their respective owners.
+      </p>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
