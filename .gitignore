@@ -51,3 +51,15 @@ test-results/
 
 # Aliexpress scraper snapshots (for regression tests)
 tests/fixtures/snapshots/*.html
+
+# Local development artifacts
+*.db
+*.sqlite
+*.sqlite3
+.coverage
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
